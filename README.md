@@ -1,8 +1,8 @@
 To run workbook:
 
 1. Clone the repo:
-   git clone https://github.com/Luisa-LubbersGonzalez/NEW-REPO-NAME.git
-   cd NEW-REPO-NAME
+   git clone https://github.com/Luisa-LubbersGonzalez/158-a2.git
+   cd 158-a2
 
 2. Make a virtual environment and install the packages (inside that folder):
    python3 -m venv .venv
